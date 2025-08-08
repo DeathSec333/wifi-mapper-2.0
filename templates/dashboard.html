@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DeathSec WiFi Mapper 2.0 - Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #1a1a1a; color: #00ff00; }
+        .header { text-align: center; padding: 20px; }
+        .stats { display: flex; justify-content: space-around; margin: 20px; }
+        .stat-box { background: #333; padding: 15px; border-radius: 10px; text-align: center; }
+        .networks { margin: 20px; }
+        .network { background: #2a2a2a; margin: 10px; padding: 10px; border-radius: 5px; }
+        .signal-strong { color: #00ff00; }
+        .signal-medium { color: #ffff00; }
+        .signal-weak { color: #ff0000; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>💀 DeathSec WiFi Mapper 2.0 Dashboard 💀</h1>
+        <p>Real-time Network Monitoring</p>
+    </div>
+    
+    <div class="stats">
+        <div class="stat-box">
+            <h3>Total Networks</h3>
+            <h2 id="total-networks">28</h2>
+        </div>
+        <div class="stat-box">
+            <h3>Hidden Networks</h3>
+            <h2 id="hidden-networks">9</h2>
+        </div>
+        <div class="stat-box">
+            <h3>Security Level</h3>
+            <h2>100% WPA2</h2>
+        </div>
+    </div>
+    
+    <div class="networks">
+        <h3>Recent Networks</h3>
+        <div id="network-list">
+            <!-- Networks will be loaded here -->
+        </div>
+    </div>
+    
+    <script>
+        // Auto-refresh every 30 seconds
+        setInterval(loadNetworks, 30000);
+        loadNetworks();
+        
+        function loadNetworks() {
+            fetch('/api/networks')
+                .then(response => response.json())
+                .then(data => {
+                    const list = document.getElementById('network-list');
+                    list.innerHTML = '';
+                    data.slice(0, 10).forEach(network => {
+                        const div = document.createElement('div');
+                        div.className = 'network';
+                        const signalClass = network.signal > -70 ? 'signal-strong' : 
+                                          network.signal > -85 ? 'signal-medium' : 'signal-weak';
+                        div.innerHTML = `
+                            <strong>${network.ssid || 'Hidden Network'}</strong>
+                            <span class="${signalClass}">${network.signal}dBm</span>
+                            <small>${network.bssid}</small>
+                        `;
+                        list.appendChild(div);
+                    });
+                });
+        }
+    </script>
+</body>
+</html>
