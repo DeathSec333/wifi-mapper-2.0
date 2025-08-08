@@ -1,0 +1,234 @@
+{
+  "metadata": {
+    "export_timestamp": "2025-08-08T16:07:54.168313",
+    "total_networks": 28,
+    "tool": "DeathSec WiFi Mapper 2.0",
+    "version": "2.0"
+  },
+  "networks": [
+    {
+      "ssid": "Turner WiFi 5_2G",
+      "bssid": "ac:22:0b:ce:66:20",
+      "signal_strength": -80,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.420873",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "",
+      "bssid": "7c:f1:7e:42:3f:6e",
+      "signal_strength": -98,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.400571",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "Okello",
+      "bssid": "7e:f1:7e:22:3f:6e",
+      "signal_strength": -99,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.373918",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "richest",
+      "bssid": "2c:ea:dc:82:33:1d",
+      "signal_strength": -97,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.347064",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "",
+      "bssid": "66:52:46:4f:02:ae",
+      "signal_strength": -100,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.324421",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "",
+      "bssid": "76:52:46:4f:02:ae",
+      "signal_strength": -97,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.293598",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "",
+      "bssid": "08:05:81:cd:76:4f",
+      "signal_strength": -69,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.266055",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "SpectrumSetup-02B1",
+      "bssid": "f4:52:46:4f:02:ae",
+      "signal_strength": -98,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.245201",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "HappyWifi-HappyLifi",
+      "bssid": "f0:7b:65:e1:db:0c",
+      "signal_strength": -96,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.220324",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "Micstnd",
+      "bssid": "f0:7b:65:26:25:f8",
+      "signal_strength": -98,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.191302",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "SpectrumSetup-AE1F",
+      "bssid": "a0:7f:8a:05:ae:25",
+      "signal_strength": -86,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.169809",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "",
+      "bssid": "0a:fa:25:df:11:bb",
+      "signal_strength": -96,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.142520",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "Turner WiFi 2.4",
+      "bssid": "04:d9:f5:9a:25:d0",
+      "signal_strength": -99,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.119022",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "DIRECT-4B-HP OfficeJet Pro 6970",
+      "bssid": "c8:d3:ff:c1:b3:4e",
+      "signal_strength": -98,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.100316",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "",
+      "bssid": "0a:fa:25:df:11:bc",
+      "signal_strength": -96,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.074715",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "Okello",
+      "bssid": "7e:f1:7e:22:52:9e",
+      "signal_strength": -96,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.050154",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "",
+      "bssid": "7c:f1:7e:42:52:9e",
+      "signal_strength": -95,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:45.031628",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "House of freeloaders",
+      "bssid": "f4:52:46:b2:33:e4",
+      "signal_strength": -81,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:50:44.999700",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "SpectrumSetup-9113",
+      "bssid": "f0:7b:65:e2:91:19",
+      "signal_strength": -98,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:09:30.568296",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "SpectrumSetup-7783",
+      "bssid": "f0:7b:65:c1:77:89",
+      "signal_strength": -99,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:09:30.554815",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "MySpectrumWiFi07-2G",
+      "bssid": "a0:64:8f:f7:66:05",
+      "signal_strength": -98,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:09:30.517945",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "SpectrumSetup-99",
+      "bssid": "64:67:72:bd:31:9b",
+      "signal_strength": -91,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:08:26.774113",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "",
+      "bssid": "d6:e2:2f:e7:45:94",
+      "signal_strength": -96,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:08:26.758610",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "Okello",
+      "bssid": "7e:f1:7e:22:53:ce",
+      "signal_strength": -100,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:08:26.729140",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "SpectrumSetup-AE1F",
+      "bssid": "a0:7f:8a:05:ae:26",
+      "signal_strength": -91,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:08:26.720543",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "Spectrum Mobile",
+      "bssid": "1a:7f:8a:05:ae:22",
+      "signal_strength": -92,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:08:26.677039",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "SpectrumSetup-08",
+      "bssid": "e8:d2:ff:b9:8d:0e",
+      "signal_strength": -99,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:08:26.669583",
+      "security_level": "🔐 Good"
+    },
+    {
+      "ssid": "",
+      "bssid": "5e:ef:68:6d:3e:d5",
+      "signal_strength": -100,
+      "encryption": "WPA2",
+      "timestamp": "2025-08-08 15:08:26.636988",
+      "security_level": "🔐 Good"
+    }
+  ]
+}

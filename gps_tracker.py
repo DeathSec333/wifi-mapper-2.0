@@ -7,19 +7,26 @@ from datetime import datetime
 class GPSTracker:
     def __init__(self):
         self.db_path = "data/wifi_networks.db"
-        self.init_gps_table()
+        self.check_gps_columns()
     
-    def init_gps_table(self):
+    def check_gps_columns(self):
+        """Check if GPS columns exist, add if missing"""
         conn = sqlite3.connect(self.db_path)
         cursor = conn.cursor()
-        cursor.execute('''
-            ALTER TABLE networks ADD COLUMN latitude REAL DEFAULT NULL
-        ''')
-        cursor.execute('''
-            ALTER TABLE networks ADD COLUMN longitude REAL DEFAULT NULL
-        ''')
+        
+        # Check existing columns
+        cursor.execute("PRAGMA table_info(networks)")
+        columns = [column[1] for column in cursor.fetchall()]
+        
+        # Add GPS columns if missing
+        if 'latitude' not in columns:
+            cursor.execute('ALTER TABLE networks ADD COLUMN latitude REAL DEFAULT NULL')
+        if 'longitude' not in columns:
+            cursor.execute('ALTER TABLE networks ADD COLUMN longitude REAL DEFAULT NULL')
+        
         conn.commit()
         conn.close()
+        print("✅ GPS columns ready")
     
     def get_location(self):
         try:
@@ -47,7 +54,7 @@ class GPSTracker:
             conn.close()
             print(f"📍 Updated {updated} networks with GPS: {lat:.6f}, {lon:.6f}")
         else:
-            print("❌ Could not get GPS location. Enable location services.")
+            print("❌ Could not get GPS location. Enable location services in Termux:API")
 
 if __name__ == "__main__":
     tracker = GPSTracker()
